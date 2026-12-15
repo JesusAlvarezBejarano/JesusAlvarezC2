@@ -1,0 +1,24 @@
+h1 {
+    font-weight: 800;
+    color: #1D3A89;
+    align-items: center;
+}
+
+p {
+    color: #000000;
+    font-weight: 500;
+    align-items: center;
+}
+
+button {
+    background-color: #1D3A8975;
+    width: 20%;
+    border-radius: 50px;
+    margin-left: 40%;
+    margin-top: 10px;
+
+    &:hover {
+        background-color: #1D3A8933;
+        transform: rotate(5deg);
+    }
+}
